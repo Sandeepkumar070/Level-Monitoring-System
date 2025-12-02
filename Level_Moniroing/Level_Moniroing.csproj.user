@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Calibration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Configuration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Furnace_Data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Loging.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Plan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Plan_Update.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tower_Lamp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

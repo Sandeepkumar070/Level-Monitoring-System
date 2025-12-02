@@ -1,0 +1,365 @@
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.exe
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.deps.json
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.runtimeconfig.json
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.pdb
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Form1.resources
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.GenerateResource.cache
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.GeneratedMSBuildEditorConfig.editorconfig
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfoInputs.cache
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfo.cs
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.CoreCompileInputs.cache
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\refint\Level_Moniroing.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.pdb
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.genruntimeconfig.cache
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\ref\Level_Moniroing.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Properties.Resources.resources
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Interop.ActUtlType64Lib.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.ResolveComReference.cache
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Guna.Charts.WinForms.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Guna.UI2.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\System.Management.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.AssemblyReference.cache
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Mo.08007C0C.Up2Date
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Configuration.resources
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Furnace_Data.resources
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Loging.resources
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Calibration.resources
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Tower_Lamp.resources
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\NModbus.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Plan.resources
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.Core.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.SecurityToken.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\DnsClient.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Bson.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.Core.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Libmongocrypt.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\SharpCompress.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Snappier.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\ZstdSharp.dll
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\linux\native\libmongocrypt.so
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\osx\native\libmongocrypt.dylib
+E:\CMR_2\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\native\mongocrypt.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.exe
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.deps.json
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.runtimeconfig.json
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.pdb
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.Core.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.SecurityToken.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\DnsClient.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Guna.Charts.WinForms.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Guna.UI2.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Bson.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.Core.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Libmongocrypt.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\NModbus.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\SharpCompress.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\Snappier.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\System.Management.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\ZstdSharp.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\linux\native\libmongocrypt.so
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\osx\native\libmongocrypt.dylib
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\native\mongocrypt.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\Level_Moniroing\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.AssemblyReference.cache
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Interop.ActUtlType64Lib.dll
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.ResolveComReference.cache
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Calibration.resources
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Configuration.resources
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Form1.resources
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Furnace_Data.resources
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Loging.resources
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Plan.resources
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Properties.Resources.resources
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Tower_Lamp.resources
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.GenerateResource.cache
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.GeneratedMSBuildEditorConfig.editorconfig
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfoInputs.cache
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfo.cs
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.CoreCompileInputs.cache
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Mo.08007C0C.Up2Date
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.dll
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\refint\Level_Moniroing.dll
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.pdb
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.genruntimeconfig.cache
+E:\Level_Moniroing\Level_Moniroing\obj\Debug\net6.0-windows\ref\Level_Moniroing.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.exe
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.deps.json
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.runtimeconfig.json
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.pdb
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.Core.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.SecurityToken.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\DnsClient.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Guna.Charts.WinForms.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Guna.UI2.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Bson.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.Core.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Libmongocrypt.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\NModbus.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\SharpCompress.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Snappier.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\System.Management.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\ZstdSharp.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\linux\native\libmongocrypt.so
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\osx\native\libmongocrypt.dylib
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\native\mongocrypt.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.AssemblyReference.cache
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Interop.ActUtlType64Lib.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.ResolveComReference.cache
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Calibration.resources
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Configuration.resources
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Form1.resources
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Furnace_Data.resources
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Loging.resources
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Plan.resources
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Properties.Resources.resources
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Tower_Lamp.resources
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.GenerateResource.cache
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.GeneratedMSBuildEditorConfig.editorconfig
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfoInputs.cache
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfo.cs
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.CoreCompileInputs.cache
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Mo.08007C0C.Up2Date
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\refint\Level_Moniroing.dll
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.pdb
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.genruntimeconfig.cache
+E:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\ref\Level_Moniroing.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.exe
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.deps.json
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.runtimeconfig.json
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.pdb
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.Core.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.SecurityToken.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\DnsClient.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Guna.Charts.WinForms.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Guna.UI2.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Bson.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.Core.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Libmongocrypt.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\NModbus.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\SharpCompress.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Snappier.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\System.Management.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\ZstdSharp.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\linux\native\libmongocrypt.so
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\osx\native\libmongocrypt.dylib
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\native\mongocrypt.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.AssemblyReference.cache
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Interop.ActUtlType64Lib.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.ResolveComReference.cache
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Calibration.resources
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Configuration.resources
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Form1.resources
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Furnace_Data.resources
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Loging.resources
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Plan.resources
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Properties.Resources.resources
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Tower_Lamp.resources
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.GenerateResource.cache
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.GeneratedMSBuildEditorConfig.editorconfig
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfoInputs.cache
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfo.cs
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.CoreCompileInputs.cache
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Mo.08007C0C.Up2Date
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\refint\Level_Moniroing.dll
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.pdb
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.genruntimeconfig.cache
+F:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\ref\Level_Moniroing.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.exe
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.deps.json
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.runtimeconfig.json
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.pdb
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.Core.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.SecurityToken.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\DnsClient.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Guna.Charts.WinForms.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Guna.UI2.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Bson.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.Core.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Libmongocrypt.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\NModbus.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\SharpCompress.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\Snappier.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\System.Management.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\ZstdSharp.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\linux\native\libmongocrypt.so
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\osx\native\libmongocrypt.dylib
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\native\mongocrypt.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.AssemblyReference.cache
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Interop.ActUtlType64Lib.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.ResolveComReference.cache
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Calibration.resources
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Configuration.resources
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Form1.resources
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Furnace_Data.resources
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Loging.resources
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Plan.resources
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Properties.Resources.resources
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Tower_Lamp.resources
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.GenerateResource.cache
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.GeneratedMSBuildEditorConfig.editorconfig
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfoInputs.cache
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfo.cs
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.CoreCompileInputs.cache
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Mo.08007C0C.Up2Date
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\refint\Level_Moniroing.dll
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.pdb
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.genruntimeconfig.cache
+D:\Level_Moniroing - Copy\Level_Moniroing\obj\Debug\net6.0-windows\ref\Level_Moniroing.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.exe
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.deps.json
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.runtimeconfig.json
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.pdb
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.Core.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.SecurityToken.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\DnsClient.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\Guna.Charts.WinForms.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\Guna.UI2.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Bson.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.Core.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Libmongocrypt.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\NModbus.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\SharpCompress.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\Snappier.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\System.Management.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\ZstdSharp.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\linux\native\libmongocrypt.so
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\osx\native\libmongocrypt.dylib
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\native\mongocrypt.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.AssemblyReference.cache
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Interop.ActUtlType64Lib.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.ResolveComReference.cache
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Calibration.resources
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Configuration.resources
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Form1.resources
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Furnace_Data.resources
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Loging.resources
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Plan.resources
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Properties.Resources.resources
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Tower_Lamp.resources
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.GenerateResource.cache
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.GeneratedMSBuildEditorConfig.editorconfig
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfoInputs.cache
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfo.cs
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.CoreCompileInputs.cache
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Mo.08007C0C.Up2Date
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\refint\Level_Moniroing.dll
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.pdb
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.genruntimeconfig.cache
+D:\Level_Moniroing _update_25_11_2024\Level_Moniroing\obj\Debug\net6.0-windows\ref\Level_Moniroing.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.exe
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.deps.json
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.runtimeconfig.json
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\Level_Moniroing.pdb
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.Core.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\AWSSDK.SecurityToken.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\DnsClient.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\Guna.Charts.WinForms.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\Guna.UI2.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Bson.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Driver.Core.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\MongoDB.Libmongocrypt.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\NModbus.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\SharpCompress.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\Snappier.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\System.Management.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\ZstdSharp.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\linux\native\libmongocrypt.so
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\osx\native\libmongocrypt.dylib
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\native\mongocrypt.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.AssemblyReference.cache
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Interop.ActUtlType64Lib.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.ResolveComReference.cache
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Calibration.resources
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Configuration.resources
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Form1.resources
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Furnace_Data.resources
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Loging.resources
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Plan.resources
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Plan_Update.resources
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Properties.Resources.resources
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.Tower_Lamp.resources
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.GenerateResource.cache
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.GeneratedMSBuildEditorConfig.editorconfig
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfoInputs.cache
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.AssemblyInfo.cs
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.csproj.CoreCompileInputs.cache
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Mo.08007C0C.Up2Date
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\refint\Level_Moniroing.dll
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.pdb
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\Level_Moniroing.genruntimeconfig.cache
+D:\Level_Moniroing _update_24-01-2025\Level_Moniroing\obj\Debug\net6.0-windows\ref\Level_Moniroing.dll
